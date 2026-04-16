@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/consentFragment">
+
+    <fragment
+        android:id="@+id/consentFragment"
+        android:name="co.javeriana.disgrafia.ui.consent.ConsentFragment"
+        android:label="Consentimiento Informado"
+        tools:layout="@layout/fragment_consent">
+        <action
+            android:id="@+id/action_consent_to_student_form"
+            app:destination="@id/studentFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentFormFragment"
+        android:name="co.javeriana.disgrafia.ui.student.StudentFormFragment"
+        android:label="Datos del Estudiante"
+        tools:layout="@layout/fragment_student_form">
+        <argument
+            android:name="consentTimestamp"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_student_to_test"
+            app:destination="@id/testProtocolFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/testProtocolFragment"
+        android:name="co.javeriana.disgrafia.ui.test.TestProtocolFragment"
+        android:label="Protocolo de Pruebas"
+        tools:layout="@layout/fragment_test_protocol">
+        <argument
+            android:name="studentId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

@@ -1,0 +1,41 @@
+# ── Gradle ────────────────────────────────────────────────────────────────────
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/gradle-wrapper.jar
+
+# ── IntelliJ / Android Studio ─────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.DS_Store
+
+# ── Android ───────────────────────────────────────────────────────────────────
+local.properties
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+
+# ── Spring Boot / Java / Kotlin ───────────────────────────────────────────────
+HELP.md
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+target/
+
+# ── Secrets / Environment ─────────────────────────────────────────────────────
+*.env
+application-prod.yml
+application-local.yml
+google-services.json
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db

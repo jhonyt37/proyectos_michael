@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: eventos-academicos
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eventos_db
+    username: eventos_user
+    password: eventos_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # Reemplazar con el issuer de tu Google OAuth2 o Keycloak
+          issuer-uri: https://accounts.google.com
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:eventos@javeriana.edu.co}
+    password: ${MAIL_PASSWORD:password}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+logging:
+  level:
+    co.javeriana: DEBUG
+    org.springframework.security: DEBUG

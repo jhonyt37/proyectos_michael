@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tamizaje Disgrafía</string>
+    <string name="consent_title">Consentimiento Informado</string>
+    <string name="consent_message">Antes de iniciar la prueba de tamizaje, confirme que cuenta
+        con el consentimiento informado FIRMADO físicamente por el padre, madre o representante
+        legal del estudiante, autorizando:\n\n• La toma de fotografías de los escritos del niño/a\n•
+        El uso de esta información para el protocolo de tamizaje de disgrafía\n•
+        El almacenamiento temporal de los datos en este dispositivo\n\nEsta validación quedará
+        registrada con fecha y hora según la Ley 1581 de 2012.</string>
+    <string name="consent_checkbox">Confirmo que tengo el consentimiento informado firmado en mi poder</string>
+    <string name="btn_continue">Continuar</string>
+    <string name="btn_new_student">Nuevo Estudiante</string>
+</resources>
